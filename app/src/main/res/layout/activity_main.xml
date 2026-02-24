@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/back_cheems"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/card1"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+        <ImageButton
+            android:id="@+id/card2"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+        <ImageButton
+            android:id="@+id/card3"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/card4"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+        <ImageButton
+            android:id="@+id/card5"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question" />
+
+        <ImageButton
+            android:id="@+id/card6"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/card7"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+        <ImageButton
+            android:id="@+id/card8"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+        <ImageButton
+            android:id="@+id/card9"
+            android:layout_width="match_parent"
+            android:layout_height="130dip"
+            android:layout_weight="1"
+            android:background="@drawable/cheems_question"/>
+
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_okey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@android:dimen/app_icon_size"
+        android:text="@string/reatry"
+        android:textColor="@android:color/holo_green_dark"/>
+
+
+</LinearLayout>
